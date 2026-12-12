@@ -315,6 +315,31 @@ function CAPTION(x,y,w,name,work,keys,src,url){
     {isTextBox:true,margin:0,x,y:y+3.0,w,h:0.5,fontFace:F,valign:"top"});
 }
 
-module.exports = { p,C,F,M,setSlide,rad,mkRnd,L,PL,E,R,POLY,TXT,NOTE,CAP,cap,ell,mir,POSE,BODYP,BODY,LINEDOT,PIKTO,PLANPERSON,
+
+/* ---------- gerçek çizim örnekleri (gorseller/) ---------- */
+const fs_=require("fs"), path_=require("path");
+const DIMS=JSON.parse(fs_.readFileSync(path_.join(__dirname,"gorseller","dims.json"),"utf8"));
+/* IMG: görseli en-boy oranını koruyarak (x,y,w,h) kutusuna sığdırır. o.align: left|center|right, o.valign: top|middle|bottom, o.border: ince çerçeve */
+function IMG(key,x,y,w,h,o={}){
+  const d=DIMS[key]; if(!d) throw new Error("görsel yok: "+key);
+  const k=Math.min(w/d.w,h/d.h), iw=d.w*k, ih=d.h*k;
+  const ix=o.align==="right"?x+w-iw:o.align==="center"?x+(w-iw)/2:x;
+  const iy=o.valign==="bottom"?y+h-ih:o.valign==="middle"?y+(h-ih)/2:y;
+  S.addImage({path:path_.join(__dirname,"gorseller",d.file),x:ix,y:iy,w:iw,h:ih,altText:o.alt||key});
+  if(o.border) R(ix,iy,iw,ih,{c:C.LIGHT,w:0.75});
+  return {x:ix,y:iy,w:iw,h:ih};
+}
+/* KEYS: anahtar kelime satırları (mavi çubuk + metin) */
+function KEYS(items,x,y,w,gap,fs){
+  items.forEach((t,i)=>{
+    const yy=y+i*gap;
+    R(x,yy+0.07,0.05,fs/72*1.05,{fill:C.BLUE,w:0});
+    TXT(t,x+0.25,yy,w-0.25,gap,{fontSize:fs,color:C.INK,lineSpacing:fs*1.25});
+  });
+}
+/* ETIKET: küçük mavi büyük harf etiket */
+function ETIKET(t,x,y,w){ TXT(t,x,y,w||4,0.3,{fontSize:12,bold:true,color:C.BLUE,charSpacing:2}); }
+
+module.exports = { IMG,KEYS,ETIKET, p,C,F,M,setSlide,rad,mkRnd,L,PL,E,R,POLY,TXT,NOTE,CAP,cap,ell,mir,POSE,BODYP,BODY,LINEDOT,PIKTO,PLANPERSON,
   CROWN,LOBES,crownShape,TRUNK,SKELETON,clipEll,SHADEHATCH,GRASS,GRAVEL,WATER,PAVING,SHADOWELL,DIM,HDIM,TREE,LIST,
   light,dark,head,divider,FRAME,CAPTION,getS:()=>S };

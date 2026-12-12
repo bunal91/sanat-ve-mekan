@@ -1,0 +1,97 @@
+{
+ "ufuk_kural": {
+  "file": "ufuk_kural.png",
+  "w": 1046,
+  "h": 732
+ },
+ "agac_kesit": {
+  "file": "agac_kesit.png",
+  "w": 1012,
+  "h": 650
+ },
+ "goz_yuk_a": {
+  "file": "goz_yuk_a.jpg",
+  "w": 853,
+  "h": 925
+ },
+ "goz_yuk_b": {
+  "file": "goz_yuk_b.jpg",
+  "w": 744,
+  "h": 974
+ },
+ "agac_insan": {
+  "file": "agac_insan.png",
+  "w": 816,
+  "h": 1054
+ },
+ "agac_adim1": {
+  "file": "agac_adim1.png",
+  "w": 360,
+  "h": 452
+ },
+ "agac_adim2": {
+  "file": "agac_adim2.png",
+  "w": 360,
+  "h": 452
+ },
+ "agac_adim3": {
+  "file": "agac_adim3.png",
+  "w": 360,
+  "h": 453
+ },
+ "agac_adim4": {
+  "file": "agac_adim4.png",
+  "w": 360,
+  "h": 453
+ },
+ "agac_notlar": {
+  "file": "agac_notlar.png",
+  "w": 950,
+  "h": 986
+ },
+ "ufuk_yuruyen": {
+  "file": "ufuk_yuruyen.png",
+  "w": 1042,
+  "h": 690
+ },
+ "agac_isik": {
+  "file": "agac_isik.jpg",
+  "w": 796,
+  "h": 1170
+ },
+ "agac_plan_suluboya": {
+  "file": "agac_plan_suluboya.jpg",
+  "w": 736,
+  "h": 800
+ },
+ "agac_plan_simge": {
+  "file": "agac_plan_simge.jpg",
+  "w": 834,
+  "h": 775
+ },
+ "agac_hiza": {
+  "file": "agac_hiza.png",
+  "w": 1182,
+  "h": 946
+ },
+ "fig_corbusier": {
+  "file": "fig_corbusier.png",
+  "w": 269,
+  "h": 826
+ },
+ "fig_gehry": {
+  "file": "fig_gehry.png",
+  "w": 509,
+  "h": 779
+ },
+ "fig_foster": {
+  "file": "fig_foster.png",
+  "w": 261,
+  "h": 670
+ },
+ "fig_piano": {
+  "file": "fig_piano.png",
+  "w": 231,
+  "h": 665
+ }
+}
